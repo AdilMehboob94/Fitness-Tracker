@@ -1,0 +1,18 @@
+{
+  "short_name": "Tracker",
+  "name": "Daily Fitness Tracker",
+  "description": "Your personal 12-week cut tracker",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#4f46e5",
+  "background_color": "#0a0a0f",
+  "orientation": "portrait-primary"
+}
